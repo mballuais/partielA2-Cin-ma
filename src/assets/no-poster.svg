@@ -1,0 +1,8 @@
+<svg width="300" height="450" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="450" fill="#e9ecef"/>
+  <g fill="#6c757d" text-anchor="middle" font-family="Arial, sans-serif">
+    <text x="150" y="200" font-size="24">🎬</text>
+    <text x="150" y="240" font-size="16">Pas d'image</text>
+    <text x="150" y="260" font-size="16">disponible</text>
+  </g>
+</svg>
