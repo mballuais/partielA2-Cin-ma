@@ -12,7 +12,7 @@ Une application React responsive utilisant l'API TMDb pour explorer le cinéma a
 
 ```bash
 # Installation
-git clone https://github.com/votre-username/cinequest.git
+git clone https://github.com/mballuais/partielA2-Cin-ma.git
 cd cinequest
 npm install
 
